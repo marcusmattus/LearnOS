@@ -1,0 +1,6 @@
+{
+  "name": "LearnOS",
+  "description": "The Adaptive Learning Operating System with multimodal camera book scanner, dynamic self-help learning paths, and adaptive teaching loops.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
